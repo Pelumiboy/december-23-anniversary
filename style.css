@@ -106,3 +106,28 @@ footer{padding:26px 8vw;display:flex;justify-content:space-between;gap:15px;bord
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}
 }
+
+
+/* Anniversary date unlock */
+body.gate-locked{overflow:hidden}
+.memory-gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 40%,rgba(91,69,45,.34),transparent 52%),#100f0e;transition:opacity .7s ease,visibility .7s ease}
+.memory-gate.is-unlocked{opacity:0;visibility:hidden;pointer-events:none}
+.gate-card{width:min(100%,510px);text-align:center;padding:clamp(32px,7vw,66px) clamp(24px,7vw,58px);border:1px solid rgba(199,168,121,.28);background:rgba(24,22,19,.84);box-shadow:0 30px 100px rgba(0,0,0,.38);position:relative}
+.gate-card:before{content:"";position:absolute;inset:9px;border:1px solid rgba(199,168,121,.10);pointer-events:none}
+.gate-kicker,.gate-foot{font-size:8px;letter-spacing:2.8px;color:var(--gold)}
+.gate-heart{font:42px/1 var(--serif);color:var(--gold);margin:27px 0 12px}
+.gate-card h1{font:400 clamp(48px,8vw,70px)/1.02 var(--serif);letter-spacing:-1.8px;margin:0 0 22px}
+.gate-card h1 em{color:var(--gold)}
+.gate-copy{font-size:12px;line-height:2;color:#c9c1b6;margin:0 0 27px}
+#memory-form{display:grid;gap:12px}
+#memory-code{width:100%;height:54px;border:1px solid rgba(199,168,121,.4);background:#11100f;color:var(--paper);text-align:center;font:500 19px var(--sans);letter-spacing:5px;outline:none;border-radius:0}
+#memory-code::placeholder{color:#82796d;font-size:12px;letter-spacing:3px}
+#memory-code:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(199,168,121,.10)}
+.gate-hint{font-size:10px;color:#9f9588;margin:0}
+.gate-error{min-height:15px;margin:0;color:#d9a49a;font-size:10px}
+#memory-form button{height:52px;border:0;background:var(--gold);color:#17130e;font:600 9px var(--sans);letter-spacing:2px;cursor:pointer;transition:background .2s,transform .2s}
+#memory-form button:hover{background:#ddc39b;transform:translateY(-2px)}
+#memory-form button span{margin-left:12px;font-size:14px}
+.gate-foot{font-size:7px;line-height:1.8;margin:30px 0 0;color:#8e806d}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(prefers-reduced-motion:reduce){.memory-gate{transition:none}#memory-form button{transition:none}}
