@@ -71,4 +71,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
   });
 
+
+  // Unlock the story with the date the relationship began.
+  const gate = document.getElementById("memory-gate");
+  const memoryForm = document.getElementById("memory-form");
+  const memoryInput = document.getElementById("memory-code");
+  const gateError = document.getElementById("gate-error");
+
+  if (gate && memoryForm && memoryInput) {
+    document.body.classList.add("gate-locked");
+
+    memoryForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const answer = memoryInput.value.trim().replace(/\s/g, "");
+
+      if (answer === "07/23" || answer === "0723") {
+        gateError.textContent = "";
+        gate.classList.add("is-unlocked");
+        document.body.classList.remove("gate-locked");
+        window.setTimeout(() => gate.remove(), 750);
+      } else {
+        gateError.textContent = "Not quite. Think of the day our story began. ♡";
+        memoryInput.value = "";
+        memoryInput.focus();
+      }
+    });
+  }
+
 });
