@@ -2,19 +2,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-  // Let the visitor enter the story from its opening note.
-  const welcomeScreen = document.getElementById("welcome-screen");
-  const enterStory = document.getElementById("enter-story");
-  document.body.classList.add("welcome-open");
-
-  if (welcomeScreen && enterStory) {
-    enterStory.addEventListener("click", () => {
-      welcomeScreen.classList.add("is-hidden");
-      document.body.classList.remove("welcome-open");
-      window.setTimeout(() => welcomeScreen.remove(), 750);
-    });
-  }
-
   // Reveal sections as they enter the screen.
   const revealItems = document.querySelectorAll(".reveal");
 
