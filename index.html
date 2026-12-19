@@ -12,6 +12,22 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="memory-gate" id="memory-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <p class="gate-kicker">A LITTLE MEMORY FIRST</p>
+      <div class="gate-heart" aria-hidden="true">♡</div>
+      <h1 id="gate-title">Before you<br><em>step inside.</em></h1>
+      <p class="gate-copy">There’s a date only the two of us would know.<br>Enter it to open this little story.</p>
+      <form id="memory-form">
+        <label class="sr-only" for="memory-code">Our special date</label>
+        <input id="memory-code" name="memory-code" type="text" inputmode="numeric" autocomplete="off" maxlength="5" placeholder="MM/DD" aria-describedby="gate-hint gate-error" required>
+        <p class="gate-hint" id="gate-hint">A hint: the day our story began.</p>
+        <p class="gate-error" id="gate-error" role="status" aria-live="polite"></p>
+        <button type="submit">UNLOCK OUR STORY <span>↗</span></button>
+      </form>
+      <p class="gate-foot">A DATE. A MEMORY. A LITTLE PIECE OF US.</p>
+    </div>
+  </div>
   <div class="grain"></div>
   <header class="topbar">
     <a class="brand" href="#home">D<span>·</span>23</a>
