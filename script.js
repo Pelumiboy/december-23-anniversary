@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
       (entries, currentObserver) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
+            entry.target.classList.add("visible");
             currentObserver.unobserve(entry.target);
           }
         });
