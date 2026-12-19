@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   } else {
     revealItems.forEach((item) => {
-      item.classList.add("is-visible");
+      item.classList.add("visible");
     });
   }
 
